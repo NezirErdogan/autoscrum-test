@@ -2,7 +2,7 @@
 
 ## About
 
-A small repository for watching the AutoScrum agents work. Nothing here is a real product.
+A small repository used to watch the AutoScrum agents at work. Nothing here is a real product.
 
 ## Team
 
