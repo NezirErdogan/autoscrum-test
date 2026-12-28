@@ -16,4 +16,4 @@ A small repository for watching the AutoScrum agents work. Nothing here is a rea
 ## Tools
 
 - Python
-- TODO: add the rest
+- GitHub Actions
