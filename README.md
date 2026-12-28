@@ -7,6 +7,7 @@ A small repository used to watch the AutoScrum agents at work. Nothing here is a
 ## Team
 
 - Nezir
+- Miray
 
 ## Rules
 
