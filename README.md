@@ -12,3 +12,8 @@ A small repository for watching the AutoScrum agents work. Nothing here is a rea
 
 - Every commit names its card, for example `AS-2 Add a contact section`.
 - Every change goes to its own branch, never straight to main.
+
+## Features
+
+- Agents move the cards.
+- The Watch Agent does the last check.
